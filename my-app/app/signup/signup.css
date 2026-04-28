@@ -1,0 +1,47 @@
+.auth-container {
+  width: 320px;
+  margin: 80px auto;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  background: white;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.password-box {
+  position: relative;
+}
+
+.eye-btn {
+  position: absolute;
+  left: 106px;
+  top: -12px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 30px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: red;
+  color: rgba(0, 0, 0, 0.868);
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+  border-radius: 6px;
+}
+
+.error {
+  color: red;
+  font-size: 13px;
+}

@@ -1,0 +1,93 @@
+.netflix {
+  background: #141414;
+  color: white;
+  min-height: 100vh;
+  font-family: Arial;
+}
+
+/* NAV */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: #000;
+}
+
+.nav button {
+  margin-left: 10px;
+  background: red;
+  border: none;
+  color: white;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+/* HERO */
+.hero {
+  padding: 60px 20px;
+  background: linear-gradient(to right, #000, #333);
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.hero a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 15px;
+  background: red;
+  color: white;
+  text-decoration: none;
+}
+
+/* ROW */
+.row-title {
+  margin: 20px;
+}
+
+.row {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  padding: 10px 20px;
+}
+
+/* CARD */
+.card {
+  position: relative;
+  min-width: 180px;
+  transition: transform 0.3s;
+}
+
+.card img {
+  width: 180px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card:hover {
+  transform: scale(1.1);
+}
+
+/* OVERLAY */
+.overlay {
+  position: absolute;
+  bottom: 0;
+  background: rgba(0,0,0,0.7);
+  width: 100%;
+  padding: 10px;
+  opacity: 0;
+  transition: 0.3s;
+  border-radius: 10px;
+}
+
+.card:hover .overlay {
+  opacity: 1;
+}
+
+.overlay a {
+  color: #00ff99;
+  text-decoration: none;
+}

@@ -1,0 +1,74 @@
+.auth-container {
+  width: 340px;
+  margin: 80px auto;
+  padding: 25px;
+  text-align: center;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  font-family: Arial;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+}
+
+.password-box {
+  position: relative;
+}
+
+.eye-btn {
+  position: absolute;
+  left: 107px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: red;
+  color: black;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.link-btn {
+  background: transparent;
+  color: #0070f3;
+  border: none;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.text {
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.text span {
+  color: #0070f3;
+  cursor: pointer;
+}
+
+.error {
+  color: red;
+  font-size: 13px;
+}
+
+.success {
+  color: green;
+  font-size: 13px;
+}
